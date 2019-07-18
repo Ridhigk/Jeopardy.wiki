@@ -1,3 +1,3 @@
-![Jeopardy concept](https://code-backup-bala.s3.amazonaws.com/picture.png)
+![Jeopardy concept](https://drive.google.com/drive/folders/1MpFhyjlfb0ex4hPJjf9hEPIRJtOYMpyA)
 
 Jeopardy Architecture - multi player game
